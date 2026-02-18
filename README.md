@@ -45,3 +45,10 @@ Instead, it layers AI orchestration on top of the existing experience to:
 - Minimize adoption risk
 - Enable measurable A/B testing
 - Validate behavior change before scaling
+
+- ## What I Would Build Next (Post-MVP Vision)
+
+- Autonomous AI orchestration
+- Real-time pipeline re-ranking
+- Cross-channel execution (SMS, email, dialer)
+- AI onboarding experience for new agents
