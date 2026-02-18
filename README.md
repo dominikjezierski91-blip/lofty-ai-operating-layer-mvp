@@ -1,73 +1,47 @@
-# React + TypeScript + Vite
+# CRM AI Operating Layer – MVP Prototype
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a working MVP prototype of an AI-led Daily Operating Layer for CRM, designed to transform the traditional dashboard into an AI-native experience.
 
-Currently, two official plugins are available:
+## Problem
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+CRM X positions itself as the first Agentic AI Operating System for real estate.
+However, the current dashboard experience still requires manual prioritization across multiple widgets.
 
-## React Compiler
+High-volume agents experience:
+- Decision fatigue at login
+- SLA risk on high-intent leads
+- Missed or delayed follow-ups
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ## Solution (MVP Scope)
 
-## Expanding the ESLint configuration
+Introduce an AI Prioritized Action Feed layered on top of the existing dashboard.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Each AI-generated action includes:
+- Revenue-based priority ranking
+- Confidence score
+- “Why this matters” explanation
+- Pre-generated draft (SMS / Email)
+- One-click execution
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- ## Live Prototype
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+🔗 https://ai-dashboard-mauve.vercel.app/
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## MVP Success Metrics
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Primary KPI:
+- ↓ Time-to-first-action after login
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Secondary:
+- ↑ % agents interacting with AI Briefing
+- ↑ AI recommendation acceptance rate
+- ↑ Follow-up completion rate
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- ## Product Rationale
+
+This MVP intentionally avoids redesigning the full dashboard.
+Instead, it layers AI orchestration on top of the existing experience to:
+
+- Minimize adoption risk
+- Enable measurable A/B testing
+- Validate behavior change before scaling
